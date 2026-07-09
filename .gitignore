@@ -33,3 +33,5 @@ build/
 .vscode/
 
 0 - Problems.MD
+
+application-local.properties
